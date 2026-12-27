@@ -1,0 +1,6 @@
+{
+  "name": "Ved Portfolio",
+  "description": "Ved's personal portfolio website featuring a multilingual handwriting Hello intro animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
